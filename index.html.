@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Table</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 500px;
+            height: 250px;
+        }
+
+        td {
+            border: 2px solid black;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>My HTML Table</h2>
+
+    <table>
+        <tr>
+            <td>A</td>
+            <td>B</td>
+            <td>C</td>
+            <td rowspan="2">D</td>
+        </tr>
+
+        <tr>
+            <td>E</td>
+            <td>F</td>
+            <td>G</td>
+        </tr>
+
+        <tr>
+            <td>H</td>
+            <td colspan="2">I</td>
+            <td>J</td>
+        </tr>
+    </table>
+
+</body>
+</html>
